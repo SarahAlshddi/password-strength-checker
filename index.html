@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <button id="langToggle">🌐 العربية</button>
+        <button id="themeToggle">☀️</button>
+    </div>
+
+    <h1 id="title">Password Strength Checker</h1>
+    <p class="subtitle" id="subtitle">All checks happen locally on your device. No data is sent to any server.</p>
+
+    <div class="card">
+        <div class="input-wrapper">
+            <button class="clear-btn">x</button>
+            <input type="password" id="passwordInput" placeholder="Enter your password">
+            <button class="toggle-btn">👁</button>
+        </div>
+
+        <ul class="criteria">
+            <li id="length">Length</li>
+            <li id="uppercase">Uppercase</li>
+            <li id="lowercase">Lowercase</li>
+            <li id="numbers">Numbers</li>
+            <li id="special">Special Character</li>
+            <li id="uncommon">Uncommon Password</li>
+        </ul>
+
+        <div class="strength-bar-wrapper">
+            <span id="strengthText">Strength</span>: <span id="strengthLabel">XX</span>
+            <div class="bar-bg">
+                <div class="bar-fill" id="barFill"></div>
+            </div>
+            <span id="percentage">0%</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
